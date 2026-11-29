@@ -6,6 +6,27 @@
     <description>Spotter updates</description>
     <language>en</language>
     <item>
+      <title>Spotter 0.9.39</title>
+      <pubDate>Sun, 29 Nov 2026 08:17:37 -0000</pubDate>
+      <sparkle:version>41</sparkle:version>
+      <sparkle:shortVersionString>0.9.39</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<h2>Spotter 0.9.39</h2>
+<ul>
+<li><b>Setup in four pages.</b> A short clip for every part, the time left while Spot reads your Mac, and a tour that starts by itself. The film is now a minute and a half.</li>
+<li><b>A tick on every file,</b> in every view. Pick several and a bar appears: Rename, Copy Text, Tag, Move to, Hold and Trash.</li>
+<li><b>Rename by what's inside.</b> Photos are named from what they show, invoices from their number, sender and date. You see every name first, and one Undo puts them back.</li>
+<li><b>Name and file new downloads.</b> A routine you can switch on: a download that is plainly an invoice, receipt, contract or statement is named and filed, with Undo. Anything Spot is not sure of is left alone and listed.</li>
+<li><b>Drop Shelf.</b> Hold files in a small window that floats over your apps, then press 1 to 9 to send them to a pinned folder. Holding moves nothing.</li>
+<li><b>Duplicates no longer stalls the window</b> on a Mac with many copies, and waits until your files have been read.</li>
+<li><b>Ask Spot (Beta) follows a conversation better:</b> "and how much is the deposit?" stays with the paper just quoted, and shows what it took your words to mean.</li>
+<li><b>Lighter on your Mac:</b> a file renamed or moved in Finder is not read again, background work takes turns, and models are let go when memory is short.</li>
+<li>Folder counts and a look inside a folder in Browse; filing by kind in Tidy; a crash after renaming is fixed.</li>
+</ul>
+]]></description>
+      <enclosure url="https://github.com/whiterabbit-vibe/thespotter-site/releases/download/v0.9.39/Spotter-0.9.39.dmg" type="application/octet-stream" sparkle:edSignature="kIOdZvXi+uDWK78Ag0DAwL9s2KiXn8pgJf9dUXYYqLC3fzyFBCgI+UehLSaYQckIPx2KgvLqlKxhr/f5nRNsAQ==" length="90791353" />
+    </item>
+    <item>
       <title>Spotter 0.9.24</title>
       <pubDate>Tue, 24 Nov 2026 13:52:18 +0000</pubDate>
       <sparkle:version>26</sparkle:version>
