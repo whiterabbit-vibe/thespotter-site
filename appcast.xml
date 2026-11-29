@@ -6,6 +6,22 @@
     <description>Spotter updates</description>
     <language>en</language>
     <item>
+      <title>Spotter 0.9.40</title>
+      <pubDate>Sun, 29 Nov 2026 12:54:38 -0000</pubDate>
+      <sparkle:version>42</sparkle:version>
+      <sparkle:shortVersionString>0.9.40</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<h2>Spotter 0.9.40</h2>
+<ul>
+<li><b>No more freezes while finding duplicates.</b> Comparing large videos could take far more memory than your Mac has and make the whole Mac stop. It now uses a small, fixed amount, however big the files.</li>
+<li><b>Clear every duplicate in one click.</b> Copies that macOS stored without duplicating their data are included now, and the page says plainly that they free almost no space.</li>
+<li><b>The first read is lighter</b> on your disk, and Tidy and Space wait until it is done, so your Mac stays quick. Search works meanwhile.</li>
+<li><b>Make Spot smarter:</b> a one-click download of the on-device model that helps Ask Spot follow a conversation.</li>
+</ul>
+]]></description>
+      <enclosure url="https://github.com/whiterabbit-vibe/thespotter-site/releases/download/v0.9.40/Spotter-0.9.40.dmg" type="application/octet-stream" sparkle:edSignature="eYmmoNqPSfy5IoJWUPcsz0bwYHx0vhhthjf6enqnkmZo4yfzrPpfVuGBJxmzvl0lkgiuy0ms6z7FZoWH90XFCg==" length="90752990" />
+    </item>
+    <item>
       <title>Spotter 0.9.39</title>
       <pubDate>Sun, 29 Nov 2026 08:17:37 -0000</pubDate>
       <sparkle:version>41</sparkle:version>
