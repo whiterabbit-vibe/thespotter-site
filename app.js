@@ -625,7 +625,7 @@
     }));
   }
 
-  // ---------- One box, three answers ----------
+  // ---------- One box, four answers ----------
   const DEMOS = {
     find: {
       q: 'wifi password',
@@ -666,6 +666,27 @@
         if (token.cancelled) return;
         const row = $('#planRow', body);
         if (row) row.innerHTML = `<span class="done">${icon('check')}Moved 3 files.</span><span class="pill ghost">${icon('undo')}Undo</span>`;
+      },
+    },
+    rename: {
+      q: "rename these by what's in them",
+      render: () => `
+        <div class="plan names"><span class="label" style="font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)">New names · Beta</span>
+          <h3>Rename 3 files by what's in them</h3>
+          <ul>
+            ${[['photo', 'IMG_4101.jpg', 'Sunset over ocean 2026-06-20.jpg', 'Spot saw: sunset over ocean with dark blue water and orange sky.'],
+               ['photo', 'IMG_4102.jpg', 'Green hills under blue sky 2026-06-21.jpg', 'Spot saw: green hills under a blue sky with white clouds.'],
+               ['doc', 'IMG_4107.pdf', 'Invoice RPS-2291 Redwood Print Shop April 14, 2026.pdf', 'An invoice from Redwood Print Shop dated April 14, 2026.']]
+              .map(([k, from, to, why]) => `<li>${icon(k)}<span><s>${from}</s><b>${to}</b><small>${why}</small></span></li>`).join('')}
+          </ul>
+          <div class="row" id="planRow"><span class="pill pill-coral">Approve</span><span class="pill ghost">Cancel</span>
+            <span class="note">${icon('undo')}Nothing is renamed until you approve. One undo puts the old names back.</span></div>
+        </div>`,
+      after: async (body, token) => {
+        await sleep(1700);
+        if (token.cancelled) return;
+        const row = $('#planRow', body);
+        if (row) row.innerHTML = `<span class="done">${icon('check')}Renamed 3 files.</span><span class="pill ghost">${icon('undo')}Undo</span>`;
       },
     },
   };

@@ -40,7 +40,7 @@
       "url": "https://thespotter.si/",
       "downloadUrl": "https://github.com/whiterabbit-vibe/thespotter-site/releases/latest/download/Spotter.dmg",
       "image": "https://thespotter.si/og-image.jpg",
-      "softwareVersion": "0.9.23",
+      "softwareVersion": "0.9.39",
       "description": "Spotter reads inside the files you choose, scans and photos included, so you can find any file by describing it. It also cleans your Mac (Tidy, duplicates, large files, unused apps), shows why your Mac is slow, and keeps your work on a board whose cards hold the real files. It runs on your Mac; your files are never uploaded.",
       "offers": {
         "@type": "Offer",
@@ -153,7 +153,15 @@
    "name": "Can it change or delete my files?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Only when you ask. Every move, rename or clean-up shows a plan you approve first. Nothing is deleted for good: files go to the Trash, and one Undo reverses it."
+    "text": "Only when you ask. A move, rename or clean-up you start shows a plan you approve first. One thing can act without a plan: the routine “Name and file new downloads”. It is off until you turn it on, acts only on invoices, receipts, contracts and statements it is sure of, and says what it did, with Undo. Nothing is deleted for good: files go to the Trash, and one Undo reverses it."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How does Spotter rename my files?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Tick the files and choose Rename…. Spot suggests a name for each from what is in it: a photo from what it shows, an invoice from its number, sender and date. Under every name, one line says why (“Spot saw: green hills under a blue sky with white clouds.”). Edit any name or untick any file. Nothing is renamed until you press Approve, extensions stay as they are, nothing is overwritten, and one Undo puts the old names back. Photo names need Apple Intelligence, or the optional image reader (557 MB, downloaded only if you choose it). Videos and recordings are named from place and date."
    }
   }
  ]
@@ -233,6 +241,7 @@
         <a href="#watch">Watch the film</a>
         <a href="#find">Find</a>
         <a href="#copy-text">Copy Text</a>
+        <a href="#rename">Rename</a>
         <a href="#ask">Ask <small>Beta</small></a>
         <a href="#do">Do <small>Beta</small></a>
         <a href="#tasks">Tasks</a>
@@ -256,6 +265,7 @@
       <ul class="hero-chips" aria-label="Also in Spotter">
         <li><a class="chip" href="#finder-task">Add to Task from Finder</a></li>
         <li><a class="chip" href="#copy-text">Copy Text</a></li>
+        <li><a class="chip" href="#rename">Rename by what's inside</a></li>
         <li><a class="chip" href="#clean">Clean and duplicates</a></li>
         <li><a class="chip" href="#mac">Health and Force Quit</a></li>
         <li><a class="chip" href="#remembers">Timeline · Places · People</a></li>
@@ -321,13 +331,13 @@
         <p class="lead">File search for Mac that finds files by what's inside them: a Spotlight alternative that works offline, a Mac cleaner and duplicate finder, and a board for your work.</p>
       </div>
       <ol class="story" aria-label="The eight parts of Spotter">
-        <li><a class="card" href="#find"><span class="num">01</span><svg class="i"><use href="#i-search"/></svg><b>Find</b><span>Describe a file the way you remember it. Spotter reads inside it.</span></a></li>
+        <li><a class="card" href="#find"><span class="num">01</span><svg class="i"><use href="#i-search"/></svg><b>Find</b><span>Describe a file the way you remember it. Spotter reads inside it, and can rename a file from what is in it.</span></a></li>
         <li><a class="card" href="#ask"><span class="num">02</span><svg class="i"><use href="#i-chat"/></svg><b>Ask</b><span>Ask what your files say, or ask about your Mac. Answers name the file and page.</span></a></li>
         <li><a class="card" href="#do"><span class="num">03</span><svg class="i"><use href="#i-bolt"/></svg><b>Do</b><span>Say the chore. Spot shows a plan, waits for your yes, and keeps an Undo.</span></a></li>
         <li><a class="card" href="#tasks"><span class="num">04</span><svg class="i"><use href="#i-board"/></svg><b>Tasks &amp; Notes</b><span>A board with your real files on the cards. Right-click a file in Finder to add it.</span></a></li>
         <li><a class="card" href="#mac"><span class="num">05</span><svg class="i"><use href="#i-heart"/></svg><b>Health</b><span>Why it's slow and what to quit, with Force Quit in the menu bar.</span></a></li>
-        <li><a class="card" href="#clean"><span class="num">06</span><svg class="i"><use href="#i-sparkle"/></svg><b>Clean</b><span>Duplicates, big files, old installers, apps you never use. To the Trash, with Undo.</span></a></li>
-        <li><a class="card" href="#remembers"><span class="num">07</span><svg class="i"><use href="#i-clock"/></svg><b>Timeline</b><span>Your week, your places, your people, and where every download came from.</span></a></li>
+        <li><a class="card" href="#clean"><span class="num">06</span><svg class="i"><use href="#i-sparkle"/></svg><b>Clean</b><span>Duplicates, big files, old installers, apps you never use. To the Trash, with Undo. Papers filed by what they are.</span></a></li>
+        <li><a class="card" href="#remembers"><span class="num">07</span><svg class="i"><use href="#i-clock"/></svg><b>Timeline</b><span>Your week, your places, your people, and where every download came from. Photos come in from a connected iPhone.</span></a></li>
         <li><a class="card" href="#privacy"><span class="num">08</span><svg class="i"><use href="#i-shield"/></svg><b>Private and safe</b><span>Read on your Mac, an encrypted index, no account. Notarized by Apple.</span></a></li>
       </ol>
     </div>
@@ -370,8 +380,8 @@
           <figcaption><b>The feature film · 1 min 55 s</b><span>The longer walk through search, answers, Tidy, Health and memory.</span></figcaption>
         </figure>
         <figure class="card">
-          <video controls playsinline preload="none" data-poster="tour-poster.jpg" width="1920" height="1080" aria-label="The Spotter tour, 2 minutes 32 seconds, in eight chapters"><source src="SpotterTour.mp4" type="video/mp4"><a href="SpotterTour.mp4">Download the tour (MP4)</a></video>
-          <figcaption><b>The tour · 2 min 32 s</b><span>Everything, in eight chapters with sound: the film Spotter shows when you first open it.</span></figcaption>
+          <video controls playsinline preload="none" data-poster="tour-poster.jpg" width="1920" height="1080" aria-label="The Spotter tour, 1 minute 24 seconds, in six short chapters"><source src="SpotterTour.mp4" type="video/mp4"><a href="SpotterTour.mp4">Download the tour (MP4)</a></video>
+          <figcaption><b>The tour · 1 min 24 s</b><span>The main features on real screens, in six short chapters with sound: the film Spotter offers when you first open it.</span></figcaption>
         </figure>
         <figure class="card">
           <video controls playsinline preload="none" data-poster="beyond-poster.jpg" width="1920" height="1080" aria-label="Beyond, a Spotter advertisement, 34 seconds"><source src="SpotterBeyond.mp4" type="video/mp4"><a href="SpotterBeyond.mp4">Download Beyond (MP4)</a></video>
@@ -405,6 +415,7 @@
         <button role="tab" id="tab-find" aria-controls="panel-demo" aria-selected="true" data-mode="find"><b>Describe</b><span>a file you half remember</span></button>
         <button role="tab" id="tab-ask" aria-controls="panel-demo" aria-selected="false" tabindex="-1" data-mode="ask"><b>Ask</b><span>about your files or your Mac</span></button>
         <button role="tab" id="tab-do" aria-controls="panel-demo" aria-selected="false" tabindex="-1" data-mode="do"><b>Do</b><span>a job across many files</span></button>
+        <button role="tab" id="tab-rename" aria-controls="panel-demo" aria-selected="false" tabindex="-1" data-mode="rename"><b>Rename</b><span>files by what's in them</span></button>
       </div>
 
       <div class="window window-solid" id="panel-demo" role="tabpanel" aria-labelledby="tab-find" aria-live="polite">
@@ -457,6 +468,7 @@
             </tbody>
           </table>
           <p class="soft small bench-more">* Without the meaning model, this one still comes first, but below the Sure match line, so you see it after Show weaker matches.</p>
+          <p class="soft small bench-more">The searches are the benchmark's own, word for word, so each rank belongs to that search. Its sample files include a made-up trip to Italy.</p>
         </div>
       </div>
 
@@ -551,8 +563,8 @@
       <div class="section-head">
         <p class="eyebrow">Find · Every day</p>
         <h2 id="look-title">Files that show themselves. Folders like Finder.</h2>
-        <p class="lead">Select a file and the details pane shows the file itself: videos play, PDFs scroll. Browse walks the folders the way Finder does, with a size on every row.</p>
-        <div class="more-bar"><button class="more-toggle" type="button" aria-expanded="false" aria-controls="look-more" aria-describedby="look-title"><span class="more-label">Show details</span><svg class="i"><use href="#i-chev"/></svg></button><span class="more-peek">Live previews · Browse in up to four panes · Six themes</span></div>
+        <p class="lead">Select a file and the details pane shows the file itself: videos play, PDFs scroll. Browse walks the folders the way Finder does. Every row shows its size, every folder says how many items it holds, and every file has a tick.</p>
+        <div class="more-bar"><button class="more-toggle" type="button" aria-expanded="false" aria-controls="look-more" aria-describedby="look-title"><span class="more-label">Show details</span><svg class="i"><use href="#i-chev"/></svg></button><span class="more-peek">Live previews · Browse in up to four panes · A tick on every file · Drop Shelf · Counts and four dates · Six themes</span></div>
       </div>
       <figure class="clip has-fallback" data-src="media/clips/browse.mp4" data-poster="media/clips/browse.jpg">
         <div class="clip-frame">
@@ -610,8 +622,65 @@
             <p>White, Cream, Mist, Sage or Blush by day, navy at night. Spot and the glass stay the same in all of them.</p>
           </div>
         </article>
+        <article class="card feat">
+          <div class="demo-mini" aria-label="Example: a folder picked in Browse shows its item count, its dates and what is inside before you open it" role="img">
+            <p class="years"><span>Small</span><span class="on">Medium</span><span>Large</span></p>
+            <ul class="rows">
+              <li><svg class="i"><use href="#i-folder"/></svg><b>Invoices</b><small>42 items · 18.6 MB</small></li>
+              <li><svg class="i"><use href="#i-folder"/></svg><b>Receipts</b><small>117 items · 64.2 MB</small></li>
+            </ul>
+            <ul class="brief">
+              <li><svg class="i"><use href="#i-folder"/></svg><span><b>Inside Invoices</b><small>2026 · 14 items<br>2025 · 28 items</small></span></li>
+              <li><svg class="i"><use href="#i-cal"/></svg><span><b>Four dates, each with its name</b><small>Taken · Created · Modified · Added to this Mac</small></span></li>
+            </ul>
+          </div>
+          <div class="feat-copy">
+            <h3>Counts, sizes and dates</h3>
+            <p>A folder says how many items it holds, and shows what is inside before you open it. Thumbnails come Small, Medium or Large. A file's dates are labelled: Taken, Created, Modified and Added to this Mac.</p>
+          </div>
+        </article>
+        <article class="card feat feat-pick">
+          <figure class="shot">
+            <img src="shots/select-bar.webp" width="1456" height="764" loading="lazy" decoding="async" alt="A list of results in Spotter with a round tick at the start of every row. Three invoices are ticked, and a bar at the bottom says “3 selected” with the buttons Rename…, Copy Text, Tag, Move to… and Trash.">
+          </figure>
+          <div class="feat-copy">
+            <h3>A tick on every file</h3>
+            <p>Every file has a tick, in every view. Pick several and a bar appears: Rename, Copy Text, Tag, Move to, Hold and Trash. Hold parks them on the Drop Shelf, a small window that floats over your apps; press 1 to 9 there to send them to a pinned folder. Holding moves nothing. The real app, in demo mode, with a made-up person's files.</p>
+          </div>
+        </article>
       </div>
     </div></div>
+  </section>
+
+  <!-- Find: Rename -->
+  <section class="section" id="rename" aria-labelledby="rename-title">
+    <div class="wrap split has-more media-split">
+      <div class="section-head">
+        <p class="eyebrow">Find · Rename</p>
+        <h2 id="rename-title">IMG_4101 becomes Sunset over ocean.</h2>
+        <p class="lead">Tick the files, choose Rename…, and Spot names each one from what is in it: a photo from what it shows, an invoice from its number, sender and date. Nothing is renamed until you press Approve.</p>
+        <div class="more-bar"><button class="more-toggle" type="button" aria-expanded="false" aria-controls="rename-more" aria-describedby="rename-title"><span class="more-label">Show details</span><svg class="i"><use href="#i-chev"/></svg></button><span class="more-peek">A why under every name · Edit or untick any · One Undo · What photo names need</span></div>
+        <div class="more" id="rename-more"><div class="more-inner">
+        <p class="more-lead">Under every new name, one line says what it was made from. Change any name, or untick a file to leave it as it is.</p>
+        <ul class="keys" aria-label="The line under each name">
+          <li><kbd>A photo</kbd><span>“Spot saw: green hills under a blue sky with white clouds.”</span></li>
+          <li><kbd>An invoice</kbd><span>“An invoice from Redwood Print Shop dated April 14, 2026.”</span></li>
+        </ul>
+        <div class="chips asks tags" aria-label="Also in Rename">
+          <span class="chip">Edit any name</span>
+          <span class="chip">Untick any file</span>
+          <span class="chip">Extensions stay as they are</span>
+          <span class="chip">Nothing is overwritten</span>
+          <span class="chip">One Undo</span>
+        </div>
+        <p class="soft small">Photo names need Apple Intelligence, or the optional image reader (557 MB, downloaded only if you choose it). Videos and recordings are named from place and date.</p>
+        </div></div>
+      </div>
+      <figure class="shot">
+        <img src="shots/rename-preview.webp" width="1440" height="1116" loading="lazy" decoding="async" alt="Spotter's Rename descriptively sheet with four files ticked. IMG_4102.jpg becomes “Green hills under blue sky 2026-06-21”, with the line “Spot saw: green hills under a blue sky with white clouds.” IMG_4101.jpg becomes “Sunset over ocean 2026-06-20”. IMG_4107.pdf becomes “Invoice RPS-2291 Redwood Print Shop April 14, 2026”, with the line “An invoice from Redwood Print Shop dated April 14, 2026.” At the bottom: Cancel and Approve: Rename 4 Files.">
+        <figcaption>The real app, in demo mode. The three pictures are drawn samples, and the names are the ones Spot gave them.</figcaption>
+      </figure>
+    </div>
   </section>
 
   <!-- 02 Ask -->
@@ -621,9 +690,10 @@
         <p class="eyebrow"><span class="chapter">02</span>Ask Spot · Beta</p>
         <h2 id="ask-title">Ask what your files say. Ask about your Mac.</h2>
         <p class="lead">Ask in plain words. Every answer from your files names the file and the page it came from.</p>
-        <div class="more-bar"><button class="more-toggle" type="button" aria-expanded="false" aria-controls="ask-more ask-more-convo ask-more-wide" aria-describedby="ask-title"><span class="more-label">Show details</span><svg class="i"><use href="#i-chev"/></svg></button><span class="more-peek">More answers · What Spot can answer · Lookups, only when you say</span></div>
+        <div class="more-bar"><button class="more-toggle" type="button" aria-expanded="false" aria-controls="ask-more ask-more-convo ask-more-wide" aria-describedby="ask-title"><span class="more-label">Show details</span><svg class="i"><use href="#i-chev"/></svg></button><span class="more-peek">More answers · Follow-ups · What Spot can answer · Lookups, only when you say</span></div>
         <div class="more" id="ask-more"><div class="more-inner">
         <p class="more-lead">Click Ask Spot at the bottom of the window and Spot's panel opens beside your work, or press ⌃⌥Space to ask from any app. Spot checks each name and number against the file and leaves out what it can't find there; when your files don't say, Spot says so.</p>
+        <p class="more-lead">Spot keeps the chat in mind. Say “turn it back off” or “do the same for Downloads”, and a small Read as line shows how Spot took it. It can't create files or folders yet, and says so.</p>
         <div class="chips asks tags" aria-label="More things to ask">
           <span class="chip">What deadlines do I have in December?</span>
           <span class="chip">Summarize the lease</span>
@@ -656,6 +726,21 @@
           <span class="spot" data-spot data-size="28"></span>
           <div class="say"><em class="why-tag">Can't check that yet</em><p>Spotter can't tell paid from unpaid invoices yet. Ask “invoices from last month” to list them, and check them against your records.</p></div>
         </div>
+        <p class="bubble me">How many PDFs are in Documents?</p>
+        <div class="reply">
+          <span class="spot" data-spot data-size="28"></span>
+          <div class="say"><em class="why-tag">From your files</em><p><b>214 PDFs</b> in Documents.</p></div>
+        </div>
+        <p class="bubble me">Do the same for Downloads</p>
+        <div class="reply">
+          <span class="spot" data-spot data-size="28"></span>
+          <div class="say"><em class="why-tag">Read as: how many PDFs are in Downloads</em><p><b>37 PDFs</b> in Downloads.</p></div>
+        </div>
+        <p class="bubble me">Make a folder for them called Taxes 2026</p>
+        <div class="reply">
+          <span class="spot" data-spot data-size="28"></span>
+          <div class="say"><em class="why-tag">Can't do that yet</em><p>I can't create files or folders yet.</p></div>
+        </div>
         </div></div>
         <p class="soft small"><b>Beta.</b> Names and numbers are checked against your files. Open the file to be sure.</p>
       </div>
@@ -676,15 +761,15 @@
   <section class="section section-deep" id="do" aria-labelledby="do-title">
     <div class="wrap split has-more">
       <div class="section-head">
-        <p class="eyebrow"><span class="chapter">03</span>Do</p>
+        <p class="eyebrow"><span class="chapter">03</span>Do · Beta</p>
         <h2 id="do-title">Say the chore. Approve the plan. Undo any time.</h2>
         <p class="lead">Say the chore the way you'd tell a colleague. Spot shows what will change, waits for your yes, and keeps an Undo.</p>
         <div class="more-bar"><button class="more-toggle" type="button" aria-expanded="false" aria-controls="do-more do-more-wide" aria-describedby="do-title"><span class="more-label">Show details</span><svg class="i"><use href="#i-chev"/></svg></button><span class="more-peek">Jobs to hand over · Routines that run on a schedule</span></div>
         <div class="more" id="do-more"><div class="more-inner">
-        <p class="more-lead">Zip and email, tidy the Desktop, rename by date, make an expense report, make a task. Email is left as a draft for you to send, and everything Spot does can be undone from Activity.</p>
+        <p class="more-lead">Zip and email, tidy the Desktop, rename by what's inside, make an expense report, make a task. Email is left as a draft for you to send, and everything Spot does can be undone from Activity.</p>
         <div class="chips asks tags" aria-label="Jobs to hand over">
           <span class="chip">Tidy my Desktop, but not the screenshots</span>
-          <span class="chip">Rename these screenshots by date</span>
+          <span class="chip">Rename these by what's in them</span>
           <span class="chip">Get my Mac ready for a presentation</span>
           <span class="chip">Make a task to edit IMG_6012.MOV due Friday</span>
         </div>
@@ -719,6 +804,7 @@
         <li class="card"><p class="when"><svg class="i"><use href="#i-clock"/></svg>Every Friday at 5:00 PM</p><b>Make an expense report from this week's receipts</b></li>
         <li class="card"><p class="when"><svg class="i"><use href="#i-down"/></svg>When a PDF lands in Downloads</p><b>File it into Finance by month</b></li>
         <li class="card"><p class="when"><svg class="i"><use href="#i-photo"/></svg>When a screenshot lands on the Desktop</p><b>File it into that month's folder</b></li>
+        <li class="card"><p class="when"><svg class="i"><use href="#i-down"/></svg>When a download lands</p><b>Name it and file it</b><span class="soft small">Off until you turn it on. It acts only on invoices, receipts, contracts and statements it is sure of, then says what it did, with Undo. Anything else waits in a list.</span></li>
       </ul>
     </div>
     </div></div>
@@ -917,13 +1003,15 @@
         </div>
       </div>
 
-      <div class="more-bar"><button class="more-toggle" type="button" aria-expanded="false" aria-controls="clean-more" aria-describedby="clean-title"><span class="more-label">Show details</span><svg class="i"><use href="#i-chev"/></svg></button><span class="more-peek">What Tidy looks at · How duplicates are chosen · Clips: Duplicates, Large files, Apps</span></div>
+      <div class="more-bar"><button class="more-toggle" type="button" aria-expanded="false" aria-controls="clean-more" aria-describedby="clean-title"><span class="more-label">Show details</span><svg class="i"><use href="#i-chev"/></svg></button><span class="more-peek">What Tidy looks at · Papers filed by what they are · How duplicates are chosen · Clips: Duplicates, Large files, Apps</span></div>
       <div class="more" id="clean-more"><div class="more-inner">
       <div class="split split-even clean-detail">
         <div class="routines-head">
           <h3>Tidy: free space without the guesswork.</h3>
           <p>Check my Mac finds what a Mac collects without anyone choosing it: forgotten downloads, old installers, duplicates, look-alike photos, big old videos, apps you no longer use, and the caches, logs and leftovers apps leave behind. The safe ones are ticked for you; the rest are your call. It never touches Mail, Messages, Photos or iCloud Drive, and in a code project it only offers rebuildable build folders, never anything your repository tracks.</p>
+          <p>Tidy also files papers by what they are: invoices into Invoices/2026, receipts into Receipts/2026. You see the plan first, and nothing moves until you approve it.</p>
           <div class="chips asks tags" aria-label="Also in Your Mac">
+            <span class="chip">Papers filed: Invoices/2026, Receipts/2026</span>
             <span class="chip">Space: where it goes, folder by folder</span>
             <span class="chip">Apps: by size, and the ones you don't open</span>
             <span class="chip">Look-alike photos, with a best pick</span>
@@ -1147,7 +1235,7 @@
           <li><svg class="i"><use href="#i-mac"/></svg><div><b>Your files never leave your Mac</b><p>Search, text in images, transcripts of recordings and answers all run on your Mac, with Apple's on-device model and the small open models you choose to download once.</p></div></li>
           <li><svg class="i"><use href="#i-lock"/></svg><div><b>The index is encrypted</b><p>What Spotter reads from your files, your tasks and notes, the small pictures in Activity, and your recent searches are stored with AES-256 encryption. The key lives in your Keychain. The list of folders it reads or never reads, and your settings, stay unencrypted on purpose, so Spotter still knows what never to read if the key is ever lost.</p></div></li>
           <li><svg class="i"><use href="#i-eye-off"/></svg><div><b>No account, no analytics</b><p>The app sends nothing about you or your files. Once a day it checks for an update, sending its version number. Each lookup on Wikipedia or Apple Maps asks first, carries only your question's words, and is listed in the app before it's sent.</p></div></li>
-          <li><svg class="i"><use href="#i-undo"/></svg><div><b>Nothing changes until you say so</b><p>Moves, renames and clean-ups show a plan first. Nothing is deleted for good: it goes to the Trash, and one Undo puts everything back.</p></div></li>
+          <li><svg class="i"><use href="#i-undo"/></svg><div><b>Nothing changes until you say so</b><p>Moves, renames and clean-ups show a plan first. A routine you turn on runs by itself, and lists what it did with Undo. Nothing is deleted for good: it goes to the Trash, and one Undo puts everything back.</p></div></li>
           <li><svg class="i"><use href="#i-person"/></svg><div><b>Faces only if you ask</b><p>Recognizing people is off until you turn it on. It runs on your Mac, and you can erase the faces whenever you like.</p></div></li>
           <li><svg class="i"><use href="#i-folder"/></svg><div><b>You choose what it reads</b><p>Pick the folders in Settings, and add any folder to Never read. A folder holding a <code>.nospotter</code> file is always skipped. The status line shows what Spotter has read, pass by pass.</p></div></li>
         </ul>
@@ -1170,6 +1258,7 @@
           <tbody>
             <tr><th scope="row">Finding a half-remembered file</th><td>Type it the way you remember it; see how it was read as chips</td><td>Search rules, one at a time</td></tr>
             <tr><th scope="row">Words inside screenshots, scans and recordings</th><td>Searchable, and copied with one click, from a file or from the screen</td><td>Text in images through Spotlight; recordings not at all</td></tr>
+            <tr><th scope="row">Renaming IMG_4101 and scan0012</th><td>Tick the files and Spot names each from what is in it, with a line saying why. You approve first, and one Undo puts the old names back</td><td>Rename by hand, or by a pattern that can't see inside</td></tr>
             <tr><th scope="row">Duplicates and space</th><td>Identical files side by side, look-alike photos, forgotten downloads, unused apps, where the space goes, with Undo</td><td>Nothing built in</td></tr>
             <tr><th scope="row">Tracking work on files</th><td>A board with the files on the cards, Add to Spotter Task in Finder's right-click menu, and links that open the card from Calendar, Notes or Reminders</td><td>Tags and folders</td></tr>
           </tbody>
@@ -1182,7 +1271,7 @@
             <tr><th scope="row">A chore in one sentence</th><td>"Zip my 2025 invoices and email them to my accountant", shown first, with Undo</td><td>By hand</td></tr>
           </tbody>
         </table>
-        <div class="more-bar"><button class="more-toggle" type="button" aria-expanded="false" aria-controls="finder-more" aria-describedby="finder-title" data-show="Show all 10 rows" data-hide="Show fewer rows"><span class="more-label">Show all 10 rows</span><svg class="i"><use href="#i-chev"/></svg></button><span class="more-peek">Answers, your Mac, downloads, last Tuesday, people and places, chores</span></div>
+        <div class="more-bar"><button class="more-toggle" type="button" aria-expanded="false" aria-controls="finder-more" aria-describedby="finder-title" data-show="Show all 11 rows" data-hide="Show fewer rows"><span class="more-label">Show all 11 rows</span><svg class="i"><use href="#i-chev"/></svg></button><span class="more-peek">Answers, your Mac, downloads, last Tuesday, people and places, chores</span></div>
         <p class="soft small">Compared with Finder in macOS 26. Spotter isn't made by or affiliated with Apple.</p>
       </div>
       </div>
@@ -1201,13 +1290,16 @@
         <p class="price-tag"><b>$9</b><span><strong>One-time · no subscription</strong><br>launch price, then $19</span></p>
         <ul>
           <li><svg class="i"><use href="#i-check"/></svg>Find any file by what's in it, with every scanned page read</li>
+          <li><svg class="i"><use href="#i-check"/></svg>Rename files by what's in them, with a why under every name and one Undo</li>
           <li><svg class="i"><use href="#i-check"/></svg>Clean your Mac: Tidy, Duplicates, Large files, Space and Apps</li>
+          <li><svg class="i"><use href="#i-check"/></svg>Papers filed by what they are: Invoices/2026, Receipts/2026, with the plan shown first</li>
           <li><svg class="i"><use href="#i-check"/></svg>Tasks: a board with your files on the cards, Add to Spotter Task from Finder, links that open the card; Notes with live file links</li>
           <li><svg class="i"><use href="#i-check"/></svg>Health, and Spot in the menu bar: your Mac at a glance, Quit and Force Quit, quick tools</li>
           <li><svg class="i"><use href="#i-check"/></svg>Copy Text from Image and from Screen</li>
           <li><svg class="i"><use href="#i-check"/></svg>Quick search from any app with ⇧⌥Space, apps included</li>
           <li><svg class="i"><use href="#i-check"/></svg>Ask Spot (Beta): answers with the file and page, questions about your Mac, jobs with Undo, routines</li>
           <li><svg class="i"><use href="#i-check"/></svg>Timeline, Your day, People, Places and Downloads</li>
+          <li><svg class="i"><use href="#i-check"/></svg>Photos from a connected iPhone (photos kept only in iCloud can fail to copy)</li>
           <li><svg class="i"><use href="#i-check"/></svg>Search by meaning; photos and videos by what's in them</li>
           <li><svg class="i"><use href="#i-check"/></svg>Browse in up to four panes; themes, light or dark</li>
           <li><svg class="i"><use href="#i-check"/></svg>No subscription and no account</li>
@@ -1242,6 +1334,7 @@
       <details><summary>How do I get help?</summary><p>Write to <a href="mailto:hey@thespotter.si">hey@thespotter.si</a>. A person reads every email.</p></details>
 
       <h3 class="faq-group">Using Spotter</h3>
+      <details><summary>How long does setup take?</summary><p>Setup is four short steps, and each part of Spotter has a short clip that shows it. Then Spotter reads the folders you chose. Duplicates waits until that first read is done, so it never shows half a list.</p></details>
       <details><summary>How is this different from Spotlight?</summary><p>Spotlight matches the words you type against file names and some text. Spotter reads what's inside your files, including text in screenshots and scans and what's said in recordings, and understands related words, dates and places. "Insurance for the cat" finds a policy that says "Luna" and "vet visits". With the meaning model, it also finds a file when none of your words are in it. It can also answer questions with the page the answer came from, and show the files around a meeting.</p></details>
       <details><summary>How do I add a file to a task from Finder?</summary><p>Select one or more files or a folder in Finder, right-click, and choose Add to Spotter Task at the bottom of the menu (on a Mac with many such items, macOS puts it under Quick Actions or Services). A small New task panel opens with the files already on the card; type a title and a day, pick a column, and press Return. The files don't move or change. If you don't see the item, tick Add to Spotter Task in System Settings → Keyboard → Keyboard Shortcuts → Services.</p></details>
       <details><summary>What is the Tasks board?</summary><p>A Kanban board inside Spotter, in the sidebar under Work. Cards sit in columns you name (it starts with To do, Doing, Waiting and Done, or the Client work or Creator presets), and each card can hold files, a due day, a checklist and notes. Drag a file onto a card, choose Add to Task… on any file in Spotter, or Add to Spotter Task in Finder's right-click menu. Open a card and its files show themselves: videos play, PDFs scroll. Move or rename a file and the card still finds it. Your tasks are kept in Spotter's encrypted index, on your Mac.</p></details>
@@ -1254,11 +1347,12 @@
       <details><summary>Can it find a photo by what's in it?</summary><p>Yes. Spotter already reads the text in photos and screenshots and where photos were taken ("photos from San Francisco"), and which camera took them ("videos from my iPhone"). Photos are dated by the camera, not by the day they were copied. With the picture model (199 MB, part of smart search, downloaded only when you choose it in setup or Settings → Intelligence), it also matches photos and videos to what they show, so "the dog on the sofa" or "sunset over the sea" finds the picture. This works in English and some European languages. All of it runs on your Mac; nothing is sent anywhere.</p></details>
       <details><summary>Does Spotter recognize faces?</summary><p>Only if you turn it on. In People you give Spot a few photos of someone and say who they are; after that “photos of Maria” or “my dad's passport” works. Recognition runs on your Mac and nothing about a face is sent anywhere. You can mark someone's photos Handle with Care, and erase the faces whenever you like.</p></details>
       <details><summary>How do I keep a folder private?</summary><p>Leave it out in Settings → Folders, add it to Never read there, or put a file named <code>.nospotter</code> inside it. Spotter never reads a folder that has one.</p></details>
-      <details><summary>Can it change or delete my files?</summary><p>Only when you ask. Every move, rename or clean-up shows a plan you approve first. Nothing is deleted for good: files go to the Trash, and one Undo reverses it.</p></details>
+      <details id="faq-rename"><summary>How does Spotter rename my files?</summary><p>Tick the files and choose Rename…. Spot suggests a name for each from what is in it: a photo from what it shows, an invoice from its number, sender and date. Under every name, one line says why (“Spot saw: green hills under a blue sky with white clouds.”). Edit any name or untick any file. Nothing is renamed until you press Approve, extensions stay as they are, nothing is overwritten, and one Undo puts the old names back. Photo names need Apple Intelligence, or the optional image reader (557 MB, downloaded only if you choose it). Videos and recordings are named from place and date.</p></details>
+      <details><summary>Can it change or delete my files?</summary><p>Only when you ask. A move, rename or clean-up you start shows a plan you approve first. One thing can act without a plan: the routine “Name and file new downloads”. It is off until you turn it on, acts only on invoices, receipts, contracts and statements it is sure of, and says what it did, with Undo. Nothing is deleted for good: files go to the Trash, and one Undo reverses it.</p></details>
 
       <h3 class="faq-group">Ask Spot (Beta)</h3>
       <details><summary>What can Ask Spot do?</summary><p>It answers and it acts. Ask about a file (“summarize the lease”, “what deadlines do I have in December”), about everything you keep (“how many photos do I have”, “what did I work on last week”), about your Mac (free space, memory, battery, how long it's been on, which apps take the most space) or about where you've been (“when did I visit San Francisco”). Ask it to change a Mac setting and it opens the right page of System Settings and says where the switch is. Or give it a job: “put my 2025 invoices in one folder, zip it and email it to my accountant”, “make a task to edit the Tahoe video due Friday”, “every Friday at 5, make my expense report”. For a job, Spot shows what will change and waits for your yes; email is left as a draft for you to send; and everything it does can be undone.</p></details>
-      <details><summary>Is Ask Spot finished?</summary><p>No, it's in Beta, and it says so. It answers what it can check: what a document says, with the file and page; dates and deadlines in your documents; spending at a store or on a kind of thing, with a line saying how it read your question; and questions about your Mac. It checks each name and number against your files and leaves out what it can't find. It can't yet tell paid from unpaid invoices, and says so. Open the file to be sure.</p></details>
+      <details><summary>Is Ask Spot finished?</summary><p>No, it's in Beta, and it says so. It answers what it can check: what a document says, with the file and page; dates and deadlines in your documents; spending at a store or on a kind of thing, with a line saying how it read your question; and questions about your Mac. It checks each name and number against your files and leaves out what it can't find. It keeps the chat in mind, so “do the same for Downloads” works, and a Read as line shows how it took your words. It can't yet tell paid from unpaid invoices or create files or folders, and says so. Open the file to be sure.</p></details>
       <details><summary>What if my files don't have the answer?</summary><p>Spot says so (“No file mentions Alex Moreno”), and for a general question it offers to look it up on Wikipedia or Apple Maps. It asks every time, unless you turn on Always allow lookups in Settings → Privacy. Only the words of your question leave your Mac, never a file name, anything from a file, or a name that appears in your files. Each lookup is listed in Privacy.</p></details>
       </div>
     </div>

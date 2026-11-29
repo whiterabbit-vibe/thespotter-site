@@ -289,7 +289,7 @@ a.link-btn { text-decoration: none; }
 .split-even { grid-template-columns: 1fr 1fr; align-items: start; }
 
 /* Tabs */
-.tabs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-bottom: 20px; }
+.tabs { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin-bottom: 20px; }
 .tabs button {
   text-align: left; cursor: pointer; font: inherit; color: var(--ink);
   background: var(--card); border: 1px solid var(--hair); border-radius: var(--radius);
@@ -343,6 +343,13 @@ a.link-btn { text-decoration: none; }
 .plan .ghost { border: 1px solid var(--hair); color: var(--ink); background: transparent; }
 .plan .note { font-size: 13.5px; color: var(--ink-soft); margin-left: auto; display: inline-flex; gap: 6px; align-items: center; }
 .done { display: inline-flex; gap: 8px; align-items: center; color: var(--accent); font-weight: 600; font-size: 15px; }
+/* The Rename tab: old name, new name, and the line that says why. */
+.plan.names li { grid-template-columns: 22px minmax(0, 1fr); align-items: start; }
+.plan.names li .i { margin-top: 2px; }
+.plan.names li span { display: grid; gap: 2px; min-width: 0; }
+.plan.names li s { font-size: 13px; color: var(--ink-soft); text-decoration: none; }
+.plan.names li b { font-weight: 600; overflow-wrap: anywhere; }
+.plan.names li small { grid-column: auto; }
 
 /* Timeline */
 .timeline { padding: 20px; }
@@ -459,6 +466,7 @@ details p { padding: 0 0 20px; color: var(--ink-soft); max-width: 62ch; }
   .proof { grid-template-columns: 1fr 1fr; row-gap: 18px; }
   .proof li:nth-child(3) { border-left: 0; padding-left: 0; }
   .grid { grid-template-columns: repeat(2, 1fr); }
+  .tabs { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .nav-links { display: none; }
   .theme-switch { margin-left: auto; }
 }
@@ -600,6 +608,9 @@ details p { padding: 0 0 20px; color: var(--ink-soft); max-width: 62ch; }
 .feat-copy { padding: 0 4px 2px; }
 .feat h3 { font-size: 20px; }
 .feat-copy p { color: var(--ink-soft); font-size: 15.5px; margin-top: 6px; }
+.bento-3 .feat-pick { grid-column: span 2; }
+.feat-pick .shot { margin: 0; }
+.routines li .small { font-size: 13.5px; margin-top: 3px; }
 .feat-wide { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap: 28px; align-items: center; }
 .demo-mini { background: var(--ground); border: 1px solid var(--hair); border-radius: 12px; padding: 14px; display: grid; gap: 12px; align-content: start; flex: 1; }
 .q { display: flex; align-items: center; gap: 8px; padding: 8px 14px; border-radius: 99px; border: 1px solid var(--hair); background: var(--card); font-size: 14.5px; }
@@ -943,6 +954,7 @@ kbd { justify-self: start; font: 600 14px var(--font); color: var(--ink); paddin
   .story { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .more-films-3 { grid-template-columns: 1fr; }
   .bento-3 { grid-template-columns: 1fr; }
+  .bento-3 .feat-pick { grid-column: auto; }
   .menubar-block { grid-template-columns: 1fr; }
   .shot-split, .notes-split { margin-top: 44px; padding-top: 32px; }
   .shot-wide { margin-bottom: 40px; }
@@ -1372,3 +1384,5 @@ details.nav-menu { border-bottom: 0; }
 @media (max-width: 640px) { .spot-hero { top: -64px; right: 10px; } .hero-demo { margin-top: 12px; } }
 /* The chapter row describes the new film; next to any other film it stays out of the way */
 .chapters.off { display: none; }
+
+#rename-more .small { margin-top: 14px; }
