@@ -6,6 +6,25 @@
     <description>Spotter updates</description>
     <language>en</language>
     <item>
+      <title>Spotter 0.9.43</title>
+      <pubDate>Fri, 04 Dec 2026 02:12:32 -0000</pubDate>
+      <sparkle:version>45</sparkle:version>
+      <sparkle:shortVersionString>0.9.43</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<h2>Spotter 0.9.43</h2>
+<ul>
+<li><b>Easy on your battery.</b> Spotter at rest now uses almost no processor. Before, it could use half a processor core with its window closed.</li>
+<li><b>Quiet while you work.</b> Learning what your photos show, what your recordings say and what your files are about now waits until your Mac is plugged in. While you use your Mac it works gently; when you step away it finishes at full speed. "Finish Now" is there if you want it done sooner.</li>
+<li><b>What Spot is doing, in plain words.</b> The panel shows what you get from each thing Spot learns ("Dog on the sofa" finds the photo) and how far it is. The counts are under Details.</li>
+<li><b>Browse no longer freezes on a slow drive.</b> A drive that takes a moment to wake no longer holds up the window, there or on other pages.</li>
+<li><b>Tasks:</b> rename a card's file right on the card (the pencil beside its name); "Show in Folder" opens it in Spotter; the close button is easier to hit.</li>
+<li>Fixed: transcribing recordings could stop with thousands still to go.</li>
+<li>Fixed: Spotter wrote far more to the disk than it needed to while learning your files, and at every launch.</li>
+</ul>
+]]></description>
+      <enclosure url="https://github.com/whiterabbit-vibe/thespotter-site/releases/download/v0.9.43/Spotter-0.9.43.dmg" type="application/octet-stream" sparkle:edSignature="V7ztLo5SkoP0TinRr32TqrMtV+CWzZ4wzGY9ei8PListutYzjMr+CKnG9KS3UvRrjaabcsoChYwaayCiZImLDw==" length="91123881" />
+    </item>
+    <item>
       <title>Spotter 0.9.42</title>
       <pubDate>Tue, 01 Dec 2026 03:45:53 -0000</pubDate>
       <sparkle:version>44</sparkle:version>
